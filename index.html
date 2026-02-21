@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Julia Programming Language</title>
+    <style>
+        :root { --primary: #9558b2; --bg: #0f172a; --text: #f1f5f9; --code: #1e293b; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: system-ui, sans-serif; background: var(--bg); color: var(--text); }
+        .container { max-width: 900px; margin: 0 auto; padding: 2rem; }
+        h1 { color: var(--primary); margin-bottom: 1rem; }
+        pre { background: var(--code); padding: 1rem; border-radius: 8px; overflow-x: auto; margin: 1rem 0; }
+        code { font-family: 'Fira Code', monospace; }
+        .comparison { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1rem 0; }
+        .lang { background: #1e293b; padding: 1rem; border-radius: 8px; text-align: center; }
+        .lang.julia { border: 2px solid var(--primary); }
+        .feature { display: flex; justify-content: space-between; padding: 0.5rem; border-bottom: 1px solid #334155; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🟣 Julia Programming Language</h1>
+        <p>As easy as Python, as fast as C.</p>
+
+        <h2>Speed Comparison</h2>
+        <div class="comparison">
+            <div class="lang julia">
+                <h3>Julia</h3>
+                <p>⭐⭐⭐⭐⭐</p>
+                <p>Fast!</p>
+            </div>
+            <div class="lang">
+                <h3>Python</h3>
+                <p>⭐⭐</p>
+                <p>Slow</p>
+            </div>
+            <div class="lang">
+                <h3>C</h3>
+                <p>⭐⭐⭐⭐⭐</p>
+                <p>Fast!</p>
+            </div>
+        </div>
+
+        <h2>Code Example</h2>
+        <pre><code># Variables
+x = 10
+name = "Julia"
+
+# Functions
+greet(name) = "Hello, $name!"
+
+# Broadcasting
+squares = [x^2 for x in 1:10]
+
+# Math built-in
+π = 3.14159...
+ℯ = 2.71828...</code></pre>
+
+        <h2>Operator Precedence</h2>
+        <div class="feature"><span>^ (Exponent)</span><span>Highest</span></div>
+        <div class="feature"><span>* /</span><span>↓</span></div>
+        <div class="feature"><span>+ -</span><span>↓</span></div>
+        <div class="feature"><span>= (Assign)</span><span>Lowest</span></div>
+    </div>
+</body>
+</html>
